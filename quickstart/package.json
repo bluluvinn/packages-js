@@ -39,7 +39,7 @@
         "dotenv": "^17.4.2",
         "get-port": "^7.2.0",
         "open": "^10.2.0",
-        "semver": "^7.8.5"
+        "semver": "^7.8.6"
     },
     "type": "module",
     "engines": {
